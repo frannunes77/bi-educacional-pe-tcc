@@ -1,0 +1,3 @@
+Devido a separação de etapas de ensino, foi criado tabelas auxiliares que unificassem os três
+tipos de ensino (três tabelas auxiliares criadas), visando posteriormente que fossem 
+juntado (unificados), gerando um arquivo final, chamado "ensinos_juntos.xlsx".

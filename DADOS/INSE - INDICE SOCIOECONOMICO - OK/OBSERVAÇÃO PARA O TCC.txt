@@ -1,0 +1,4 @@
+Devido as mudanças metodológicas em alguns anos, 2015 não foi incluido, 
+tendo em vista que o seu valor varia de 0 a 100, diferente dos anos subsequentes.
+A pasta Teste, apenas foi um "teste", tendo em vista as dificuldades encontradas 
+durante o ETL.

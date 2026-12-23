@@ -1,0 +1,4 @@
+Primeiramente, foi criado um arquivo provisório .ktr com o objetivo de gerar um arquivo .xlsx 
+provisório, para que no .ktr principal, fosse possível separar por etapa de ensino.
+Esse arquivo provisório, junto ao seu .ktr, se encontram na pasta ARQUIVO PROVISORIO.
+O arquivo final e utilizado como padrão, será o "adeq_form_docente_conjunto.xlsx".
