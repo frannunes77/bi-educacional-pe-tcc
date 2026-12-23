@@ -30,5 +30,5 @@ A conexão utiliza `localhost`. Ajuste usuário e senha para o seu ambiente.
 
 ## Aplicação
 
-A aplicação completa está disponível em: [[link do Power BI].](https://app.powerbi.com/view?r=eyJrIjoiOTJhMzc2MTctMTNjNi00OTFkLWEwNjctNzEwNGM0Y2YwZDU2IiwidCI6IjBlNjA1YTU0LTdmNDUtNDVkYi1iYTc4LWQzODRhYzViMWYyYSJ9)
+A aplicação completa está disponível em: https://app.powerbi.com/view?r=eyJrIjoiOTJhMzc2MTctMTNjNi00OTFkLWEwNjctNzEwNGM0Y2YwZDU2IiwidCI6IjBlNjA1YTU0LTdmNDUtNDVkYi1iYTc4LWQzODRhYzViMWYyYSJ9)
 
